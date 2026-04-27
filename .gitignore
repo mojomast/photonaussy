@@ -1,0 +1,8 @@
+bin/
+nimcache/
+*.exe
+*.dll
+*.so
+tests/test_photona
+tests/test_main
+main
